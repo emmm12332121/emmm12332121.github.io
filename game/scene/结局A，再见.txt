@@ -1,0 +1,41 @@
+bgm:P1-01_Title_Lilie.mp3;
+changeBg: 选择背景图片;
+intro:你放弃了签字，继续你的初中生活。中考结束后，你成功考入了实验班-26班。
+  |你看着旁边两个自招班里抽象的氛围，既有一份放弃那份人生的感慨，又有一份对亲自经历备战中考那段时光的珍贵时光的追忆。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=2000;
+intro:不管怎样，你本以为你将会度过一段稀松平常的高考生活。
+  |直到那个人在分班考试后，出现在26班的门口...
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=2000;
+intro:那才是高中生活的开始。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeBg:A结局.png;
+changeBg: 选择背景图片;
+bgm:【巴士愚人节活动OST】WAW！！哇呜！！.mp3;
+A:...... -fontSize=medium;
+A:这是个什么烂结局?; -sayPlaceHolder;
+B:你怎么能这么说呢！这可是我观测了14,000,605故事线才发现的唯一一条我们没有进入自招班的故事线。;
+B:你不觉得很神圣吗？;
+A:........神圣在哪？;
+B:在27班。;
+A:......你赔我点钱吧。;
+intro:故事的，某处撕开了一道缝隙。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+setVar:name=end1 -global;
+setVar:end1=1 -global;
+changeScene:真结局检查点.txt;

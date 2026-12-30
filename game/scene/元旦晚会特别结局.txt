@@ -1,0 +1,82 @@
+后期:......;
+:;
+bgm:【鳴花ヒメ】银莲花差错【とり】.mp3;
+intro:好吧这个故事不得已于此突然暂停
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=3000;
+intro:其实原本应该更长一点的，以及许多人应该会有更多的戏份。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=3000;
+intro:譬如原本是有物理课上的戏份的，以及数学课上和部分下一部分的内容也有做好。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=3000;
+intro:但在28号晚上整个游戏的剧本被不知名东西袭击了。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=3000;
+intro:整个第一章part4与后续全丢了
+  -fontSize=medium
+  -backgroundImage=ScreenShot_2026-12-29_231526_054.png
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=3000;
+intro:然后整个戏剧表演、上课与辩论赛前半段准备阶段的剧情就全丢了.......
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=3000;
+intro:最后没办法了现补上了戏剧表演，其他丢掉的情节就只能往后退了
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=3000;
+intro:那总之，忙活了一个月的豆腐渣工程可算交稿了
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=3000;
+intro:那最后，在2026年的最后一天
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=3000;
+intro:元旦，快乐。
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=3000;
+changeBg:微信图片_2026-12-29_232331_298.png;
+wait:3000;
+changeBg:ScreenShot_2026-12-29_232224_889.png;
+wait:3000;
+changeBg:ScreenShot_2026-12-29_232135_491.png;
+wait:3000;
+changeBg:ScreenShot_2026-12-30_121046_219.png;
+wait:3000;
+changeBg:新建文件夹 (5)/微信图片_20260706215357_293_25.jpg;
+wait:3000;
+changeBg:ScreenShot_2026-12-29_232824_721.png;
+intro:再见！
+  -fontSize=large
+  -backgroundColor=rgba(255, 255, 255, 1)
+  -fontColor=rgba(0, 0, 0, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+end;

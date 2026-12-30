@@ -1,0 +1,37 @@
+我:呼.......;
+我:可以的，可以的。;
+我:不过是一个自我介绍，我应该还是可以的。;
+changeBg:教室 前 上午.png;
+我:那个...;
+:看着台下三十多双眼睛，嘴边的词怎么也吐不出来。;
+我:“不能这个时候紧张口牙！”;
+:呼....;
+我:我是来自..... -notend;
+changeBg:none -next;
+bgm:none;
+intro:<system>数据意外丢失
+  |<system>数据意外丢失retry
+  |<system>数据意外丢失retry
+  |未发现数据■■■
+  |正在尝试重新加载数据■■■.......
+  |未发现可调用数据■■■
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 0, 0, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+intro:正在尝试跳过调用数据■■■......
+  |正在尝试恢复系统......
+  |正在尝试恢复场景：幻梦<章节一>......
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(8, 255, 45, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeBg:教室 前 上午.png -next;
+我:....呃，好像也没什么想说的了。;
+我:今后请多多指教，谢谢。;
+我:"...感觉有点砸了";
+:没事，你至少比某个故事线的那个雷霆的你的自我介绍好多了。;
+setVar:a=0;
+changeScene:章节一part2.txt;

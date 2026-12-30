@@ -1,0 +1,51 @@
+changeBg:教室  白天.png;
+我:呼......;
+我:可以的。;
+bgm:YMCA.mp3;
+角色名，留空以继承上句:一轮强劲音乐响起，好像是一首很旧的歌，由一位美国总统曾唱过的歌，而更在此刻，一个身影全班的面前出现。
+  -clear;
+:不太清楚这首歌的根源，但一种古怪的感觉忽然出现，全班人的鸡皮不禁立刻布满全身。前来的那个人，究竟是什么「嘉豪」了？;
+changeBg:教室 前 上午.png;
+:那人跳上讲台。;
+:不，他的动作已经完全不能用跳来描述了。;
+:那是一种诡异的、扭曲的、不可名状、无法形容的姿态翻上了教室前。;
+我:“唏，young man！”;
+:看着这个人对全班人来说，就比面前十亿个大XX更恐怖....更可怕呀！;
+我:来自[403 forbidden数据意外丢失]的[403 forbidden数据意外丢失]，
+  -notend
+  -fontSize=medium;
+changeBg:none -next;
+bgm:none;
+intro:<system>数据意外丢失
+  |<system>数据意外丢失retry
+  |<system>数据意外丢失retry
+  |未发现数据■■■
+  |正在尝试重新加载数据■■■.......
+  |未发现可调用数据■■■
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 0, 0, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+intro:正在尝试跳过调用数据■■■......
+  |正在尝试恢复系统......
+  |正在尝试恢复场景：幻梦<章节一>......
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(8, 255, 45, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeBg:教室 前 上午.png -next;
+......我不是来适应班级的，我是来给班级定调的。你们负责青春，我负责氛围。你可以说我抽象，但你不能说我没氛围，OK?;
+bgm:【巴士愚人节活动OST】WAW！！哇呜！！.mp3;
+:...... -concat;
+:冷知识，现实生活中是不会平白无故响起音乐的。;
+全班同学:.......;
+我:.......;
+:哦对了，现实中也不能save and load。;
+我:........;
+我:“寄”;
+:没事，你至少造出了一堆绷绷炸弹。;
+setVar:name=a;
+setVar:a=1;
+changeScene:章节一自我介绍选项一后续.txt.txt;

@@ -1,0 +1,23 @@
+;初始场景，以及特效演示
+bgm:P16-19_Fort_North.mp3;
+intro:......
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+intro:我需要回忆一下......
+  -fontSize=medium
+  -backgroundColor=rgba(0, 0, 0, 1)
+  -fontColor=rgba(255, 255, 255, 1)
+  -animation=fadeIn
+  -delayTime=1500;
+changeBg:录取书.png;
+ -sayPlaceHolder;
+我:虽说是考上了，但内心总有点犹豫。 -clear -fontSize=medium;
+角色名，留空以继承上句:真的要一声不吭的离开两年多的初中，直接进入紧张的高中生活吗？
+  -clear;
+角色名，留空以继承上句:不，如果不这样的话，又怎么能进一步有更好的学习资源呢？
+  -clear;
+角色名，留空以继承上句:...... -clear;
+choose:选择签字:章节一part1.txt|放弃签字:结局A，再见.txt;
