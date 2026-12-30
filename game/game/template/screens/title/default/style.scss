@@ -1,0 +1,136 @@
+.Title_main {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 2560px;
+  height: 1440px;
+  z-index: 13;
+  background-size: 100% 100%;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.Title_buttonList {
+  font-family: "资源圆体",serif;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  min-width: 640px;
+  height: 1440px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: 120px;
+  transition: background 0.75s;
+  box-sizing: border-box;
+}
+
+.Title_button {
+  flex: 0 1 auto;
+  text-align: left;
+  cursor: pointer;
+  padding: 17.92px 0px;
+  margin: 18px 0px;
+  transition: transform 0.22s ease,opacity 0.22s ease;
+  background: transparent;
+  backdrop-filter: none;
+  border: 0px solid transparent;
+  border-radius: 0px;
+  transform: none;
+  overflow: visible;
+}
+
+.Title_button:hover {
+  transform: translate3d(0px, -3px, 0px) scale(1.01);
+  padding: 17.92px 0px;
+  filter: drop-shadow(0px 6px 8px rgba(6, 10, 18, 0.06)) drop-shadow(0px 3px 4px rgba(6, 10, 18, 0.04));
+}
+
+.Title_button:disabled, .Title_button.Title_button_disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.Title_button:disabled:hover, .Title_button.Title_button_disabled:hover {
+  transform: none;
+  filter: none;
+  padding: 17.92px 0px;
+}
+
+.Title_button_text {
+  display: block;
+  padding: 0.08em 0.55em 0.12em 0.35em;
+  font-size: 51.2px;
+  font-weight: bold;
+  font-family: "资源圆体",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+  letter-spacing: 0.16em;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: #ffffff;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 0.09em rgba(12, 20, 32, 0.7);
+  text-shadow: 0px 2px 6px rgba(7, 12, 20, 0.15),0px 1px 2px rgba(7, 12, 20, 0.1);
+}
+
+/* Migrated from legacy template */
+
+.Title_buttonList {
+  font-family: "资源圆体","思源宋体";
+  display: flex;
+  position: relative;
+  left: 120px;
+  height: 152.5%;
+  justify-content: center;
+  align-items: flex-start;
+  flex-flow: column;
+  transition: background 0.75s;
+  padding-left: 120px;
+  width: 10000px;
+  top: -140px;
+}
+
+.Title_button {
+  text-align: left;
+  flex: 0 1 auto;
+  cursor: auto;
+  padding: 1.0px 0px 0.7px 0px;
+  margin: 26px 0px 18px 0px;
+  transition: transform 0.22s ease,opacity 0.22s ease;
+  backdrop-filter: none;
+  border: 0;
+  border-radius: 0;
+  transform: none;
+  overflow: visible;
+}
+
+.Title_button_text {
+  font-weight: bold;
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  padding: 0.08em 0.55em 0.12em 0.35em;
+  transform-origin: left center;
+  transition: transform 0.22s ease;
+  white-space: nowrap;
+  font-size: 200%;
+  font-family: '资源圆体',-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen,Ubuntu,Cantarell,Fira Sans,Droid Sans,Helvetica Neue,sans-serif;
+  letter-spacing: 0.16em;
+  line-height: 1.22333;
+  color: #ffffff;
+}
+
+.Title_button:hover {
+  transform: translate3d(0, -3px, 0) scale(1.01);
+  padding: 1px 0px 0.7px 0px;
+  filter: drop-shadow(0 6px 8px rgba(6, 10, 18, 0.06));
+}
+
+.Title_button:hover .Title_button_text {
+  text-shadow: none;
+}
+
+.Title_button:disabled, .Title_button.Title_button_disabled {
+  cursor: not-allowed!important;
+  opacity: 0.45;
+}

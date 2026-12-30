@@ -1,0 +1,7 @@
+Game_name:幻梦;
+Game_key:355d4bc89c50ed2;
+Title_img:界面图.png;
+Title_bgm:M-art音乐 夢見る人形 梦中的人偶.mp3;
+Textbox_theme:imss;
+Enable_Continue:true;
+Default_Language:zh_CN;
